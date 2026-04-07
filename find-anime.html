@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <script src="index.js"></script>
+    <script src="https://kit.fontawesome.com/01276dfdc1.js" crossorigin="anonymous"></script>
+    <link rel="html" href="#find-anime" >
+    <title>AnimeScout</title>
+</head>
+<body>
+    
+<!-- NAVIGATION -->
+
+    <section id="nav">
+        <nav>
+            <div class="nav__container">
+                <img src="./assets/eyes.png" class="logo">
+                <ul class="nav__links">
+                    <li><a href="home.html" class="nav__link">Home</a></li>
+                    <li><a href="find-anime.html" class="nav__link">Find Anime</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </section>
+
+<!-- Landing Page -->
+
+    <section id="landing-page">
+        <header class="header__container">
+            <figure class="header__background--img">
+                <img src="./assets/find-anime.png" alt="Anime Scout Find Anime Page" class="header__img">
+            </figure>
+            <div class="header__content">
+                <h1 class="header__title">Browse Our Anime Collection</h1>
+                <div  class="input__wrapper">
+                <input id="search-input" action="search-bar" type="search" placeholder="Search by description, name, keyword" class="header__input">
+                    <button type="submit" class="btn click">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+             <div class="anime-list" id="anime-list"></div>
+    </section>
+
+<!-- FOOTER -->
+    <footer>
+        <p class="footer__text">Copyright &copy; 2026 AnimeScout. All rights reserved.</p>
+    </footer>
+</body>
+</html>

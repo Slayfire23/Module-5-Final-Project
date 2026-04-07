@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    background-color: black;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+nav {
+    height: 80px;
+    display: flex;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    color: white;
+}
+
+i {
+    color: darkred;
+    font-size: 24px;
+}
+
+.click {
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+button {
+    cursor: pointer;
+}
+
+/*
+
+NAVIGATION
+
+*/
+
+.nav__container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 32px auto;
+}
+
+.nav__links {
+    margin-top: 32px;
+}
+
+.nav__link {
+    margin-left: 16px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px;
+    color: white;
+}
+
+.nav__link:hover {
+    text-decoration: underline;
+    color: darkred;
+}
+
+.logo {
+    width: 125px;
+    margin-top: 32px;
+}
+
+input, textarea {
+    width: 100%;
+    color: darkred;
+    outline: none;
+    border: 3px solid white;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    height: 40px;
+    transition: all 300ms ease;
+}
+
+/*
+
+HEADER
+
+*/
+
+#landing-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__container {
+    position: relative;
+    display: inline-block;
+}
+
+.header__img {
+    margin-top: 24px;
+    width: 100%;
+    height: 1200px;
+    opacity: 12%;
+    z-index: 0;
+    display: block;
+
+}
+
+.header__content {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: white;
+    display: flex;
+    background-color: black;
+}
+
+.header__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header__title {
+    font-size: 60px;
+    margin-bottom: 12px;
+    line-height: 1;
+    color: white;
+    text-align: center;
+    display: flex;
+    width: 800px;
+}
+
+.input__wrapper {
+    width: 100%;
+    max-width: 750px;
+    margin: 32px auto;
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+
+.anime-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 24px;
+    z-index: 60;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+/* Limit to 4 columns on large screens, 3/2/1 on smaller */
+@media (min-width: 1200px) {
+    .anime-list { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 900px) and (max-width: 1199px) {
+    .anime-list { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+    .anime-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Card styles */
+.anime-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    color: white;
+}
+.anime-image img.anime-img {
+    width: 110px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+.anime-details {
+    flex: 1;
+    min-width: 0;
+}
+.anime-title {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #fff;
+}
+.anime-description {
+    font-size: 13px;
+    color: #ddd;
+    margin-top: 8px;
+}
+
+.sort-select {
+    margin-left: 12px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(0,0,0,0.6);
+    color: white;
+}
+
+.sort-select option { color: black; }
+
+/*
+
+FOOTER
+
+*/
+
+footer {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 24px;
+}
